@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service — ZeroEmiWorks</title>
+  <meta name="description" content="省エネ計算・BELS・ZEB・CASBEE・補助金支援。ZeroEmiWorksの5つの専門サービスを詳しくご紹介します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav id="nav">
+  <a href="index.html" class="nav-logo"><div class="logo-mark">ZE</div><span class="logo-text">ZeroEmiWorks</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="service.html" class="active">Service</a></li>
+    <li><a href="flow.html">Flow</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html" class="nav-cta">まず相談する</a></li>
+  </ul>
+  <button class="nav-hamburger" id="navHamburger" aria-label="メニュー"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-mobile-menu" id="navMobileMenu">
+  <a href="index.html">Home</a><a href="service.html">Service</a><a href="flow.html">Flow</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html" class="nav-cta">まず相談する</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-num">S</div>
+  <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Service</span></div>
+  <div class="page-hero-label">Services</div>
+  <h1>建物の価値を、<br><em>設計する。</em></h1>
+  <p class="page-hero-sub">省エネ計算・BELS・ZEB・CASBEE・補助金支援。5つの専門領域で、あなたのプロジェクトに最適な環境設計を提供します。</p>
+</section>
+
+<!-- OVERVIEW -->
+<section class="section" style="background: var(--c-surface); border-top: 1px solid rgba(93,216,138,0.08);">
+  <div class="section-inner">
+    <div class="overview-intro">
+      <div class="reveal">
+        <div class="section-eyebrow">Our Approach</div>
+        <h2>制度名より、<em>価値を</em><br>語る。</h2>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <p>「BELS申請します」ではなく「あなたの建物の市場価値を数字で証明します」——私たちは常にゴールから逆算して設計します。制度はそのための手段であり、目的は建物の未来価値を最大化することです。</p>
+      </div>
+    </div>
+
+    <!-- SERVICE CARDS -->
+    <div class="service-cards reveal">
+      <div class="service-card">
+        <div class="service-card-num">01</div>
+        <div class="service-card-body">
+          <div class="service-tag">Energy Calculation</div>
+          <h3>省エネルギー計算・届出</h3>
+          <p>建築物省エネ法に基づく一次エネルギー消費量計算、外皮性能計算（UA値・ηAC値）、省エネ基準への適合確認、届出・申請書類の作成まで対応。設計初期段階からの相談が、コスト削減のカギです。</p>
+          <div class="service-features">
+            <div class="service-feature">一次エネルギー消費量計算（非住宅・住宅）</div>
+            <div class="service-feature">外皮性能計算（UA値・ηAC値）</div>
+            <div class="service-feature">省エネ基準適合判定対応</div>
+            <div class="service-feature">設計変更・修正対応</div>
+          </div>
+        </div>
+        <div class="service-card-badge"><div class="badge-label">対象建物</div><div class="badge-value">住宅・非住宅</div></div>
+      </div>
+      <div class="service-card">
+        <div class="service-card-num">02</div>
+        <div class="service-card-body">
+          <div class="service-tag">Rating & Certification</div>
+          <h3>BELS評価・取得支援</h3>
+          <p>建築物省エネルギー性能表示制度（BELS）の評価申請から認定取得まで全支援。5段階の星評価で建物の省エネ性能を市場に証明し、売買・賃貸での資産価値向上につなげます。</p>
+          <div class="service-features">
+            <div class="service-feature">BELS評価申請書類の作成・提出</div>
+            <div class="service-feature">評価機関との折衝・修正対応</div>
+            <div class="service-feature">取得後の表示ラベル活用アドバイス</div>
+            <div class="service-feature">ZEH・ZEBとの組み合わせ提案</div>
+          </div>
+        </div>
+        <div class="service-card-badge"><div class="badge-label">評価段階</div><div class="badge-value">★〜★★★★★</div></div>
+      </div>
+      <div class="service-card">
+        <div class="service-card-num">03</div>
+        <div class="service-card-body">
+          <div class="service-tag">Net Zero Energy Building</div>
+          <h3>ZEB設計・認定支援</h3>
+          <p>Net Zero Energy Building（ZEB）の実現に向けた設計支援。ZEB Ready・Nearly ZEB・ZEBの各段階に応じた設備・外皮・再エネの統合設計で、補助金活用と合わせた最適プランを提案します。</p>
+          <div class="service-features">
+            <div class="service-feature">ZEB計画の策定・実現可能性確認</div>
+            <div class="service-feature">設備・外皮・再エネの統合設計提案</div>
+            <div class="service-feature">ZEB認定申請書類の作成</div>
+            <div class="service-feature">ZEB化に伴う補助金との連携</div>
+          </div>
+        </div>
+        <div class="service-card-badge"><div class="badge-label">対応レベル</div><div class="badge-value">Ready〜ZEB</div></div>
+      </div>
+      <div class="service-card">
+        <div class="service-card-num">04</div>
+        <div class="service-card-body">
+          <div class="service-tag">CASBEE</div>
+          <h3>CASBEE評価・認証支援</h3>
+          <p>建築環境総合性能評価システム（CASBEE）による環境品質・環境負荷の総合評価を支援。自治体届出要件への対応から、プレミアム物件としての差別化戦略まで提案します。</p>
+          <div class="service-features">
+            <div class="service-feature">CASBEE評価申請書類の作成</div>
+            <div class="service-feature">自治体届出要件への対応</div>
+            <div class="service-feature">BELSとの組み合わせ評価戦略</div>
+            <div class="service-feature">スコアアップのための設計改善提案</div>
+          </div>
+        </div>
+        <div class="service-card-badge"><div class="badge-label">評価結果</div><div class="badge-value">S〜C ランク</div></div>
+      </div>
+      <div class="service-card">
+        <div class="service-card-num">05</div>
+        <div class="service-card-body">
+          <div class="service-tag">Subsidy Strategy</div>
+          <h3>補助金戦略・申請支援</h3>
+          <p>建築省エネ分野の補助金は多数存在しますが、情報と申請ノウハウがなければ使えません。プロジェクトに最適な補助金を選定し、採択率の高い申請書類の作成から採択後の実績報告まで全支援します。</p>
+          <div class="service-features">
+            <div class="service-feature">活用可能な補助金の選定・比較</div>
+            <div class="service-feature">採択率の高い申請書類の作成</div>
+            <div class="service-feature">審査機関との折衝・追加資料対応</div>
+            <div class="service-feature">採択後の実績報告書作成支援</div>
+          </div>
+        </div>
+        <div class="service-card-badge"><div class="badge-label">支援範囲</div><div class="badge-value">選定〜報告</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" style="background: var(--c-bg);">
+  <div class="section-inner">
+    <div class="pricing-header reveal">
+      <div class="section-eyebrow">Pricing</div>
+      <h2>料金の目安</h2>
+      <p>プロジェクト規模・内容により変動します。まず無料相談でお見積もりを。</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card reveal">
+        <div class="pricing-tag">Basic</div>
+        <h3>省エネ計算・届出</h3>
+        <div class="price">要相談</div>
+        <div class="price-note">建物用途・規模・設計段階により変動</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li>一次エネルギー消費量計算</li>
+          <li>外皮性能計算</li>
+          <li>届出書類の作成</li>
+          <li>1回修正対応</li>
+        </ul>
+      </div>
+      <div class="pricing-card featured reveal reveal-delay-1">
+        <div class="pricing-tag">Standard — 人気</div>
+        <h3>BELS／ZEB 取得支援</h3>
+        <div class="price">要相談</div>
+        <div class="price-note">評価申請〜取得まで一括対応</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li>省エネ計算（含む）</li>
+          <li>BELS / ZEB 申請書類作成</li>
+          <li>評価機関との折衝</li>
+          <li>修正対応（複数回）</li>
+          <li>取得後アドバイス</li>
+        </ul>
+      </div>
+      <div class="pricing-card reveal reveal-delay-2">
+        <div class="pricing-tag">Full Package</div>
+        <h3>補助金込み フルサポート</h3>
+        <div class="price">要相談</div>
+        <div class="price-note">補助金活用で実質コストを大幅削減</div>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li>BELS / ZEB 支援（含む）</li>
+          <li>補助金選定・申請書作成</li>
+          <li>審査対応・追加資料作成</li>
+          <li>採択後の実績報告支援</li>
+          <li>設計初期からの相談対応</li>
+        </ul>
+      </div>
+    </div>
+    <p class="pricing-note reveal">※ 補助金を活用した場合、サービス費用を実質ゼロ以下に抑えられるケースがあります。詳しくは無料相談にてご確認ください。</p>
+  </div>
+</section>
+
+<!-- PAGE CTA -->
+<section class="page-cta on-surface">
+  <div class="page-cta-bg">SERVICE</div>
+  <div class="page-cta-inner">
+    <div class="section-eyebrow" style="justify-content:center;">Contact</div>
+    <h2>まず、<em>話してみて</em><br>ください。</h2>
+    <p>どのサービスが必要か、まだわからなくても大丈夫です。プロジェクトの状況をお聞かせいただければ、最適な進め方をご提案します。</p>
+    <a href="contact.html" class="btn-primary">無料相談を申し込む →</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><div class="logo-mark">ZE</div><span class="logo-text">ZeroEmiWorks</span></a>
+        <p>建築エネルギー設計を通して、環境問題の解決に貢献する。省エネ計算・BELS・ZEB・補助金支援の専門会社。</p>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="service.html">Service</a></li><li><a href="flow.html">Flow</a></li><li><a href="faq.html">FAQ</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="service.html">省エネ計算</a></li><li><a href="service.html">BELS評価</a></li><li><a href="service.html">ZEB設計</a></li><li><a href="service.html">CASBEE</a></li><li><a href="service.html">補助金支援</a></li></ul></div>
+        <div class="footer-col"><h4>Info</h4><ul><li><a href="#">プライバシーポリシー</a></li><li><a href="#">特定商取引法</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 ZeroEmiWorks. All rights reserved.</span>
+      <span class="footer-accent">Building for a <span>Zero Emission</span> Future.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

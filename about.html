@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — ZeroEmiWorks</title>
+  <meta name="description" content="ZeroEmiWorksの会社概要・代表プロフィール・創業の思いをご紹介します。建築エネルギー分野の専門家として、建物の未来価値を設計します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* About hero full-screen layout */
+    .about-fullhero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 7rem 3rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .about-fullhero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 50% 70% at 70% 30%, rgba(26,92,58,0.25) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 10% 80%, rgba(93,216,138,0.06) 0%, transparent 50%),
+        var(--c-bg);
+    }
+    .about-fullhero-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(93,216,138,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(93,216,138,0.04) 1px, transparent 1px);
+      background-size: 80px 80px;
+      mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 0%, transparent 70%);
+    }
+    @media (max-width: 768px) {
+      .about-fullhero { padding: 7rem 1.5rem 4rem; min-height: auto; }
+      .about-hero-grid { grid-template-columns: 1fr !important; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav id="nav">
+  <a href="index.html" class="nav-logo"><div class="logo-mark">ZE</div><span class="logo-text">ZeroEmiWorks</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="service.html">Service</a></li>
+    <li><a href="flow.html">Flow</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="contact.html" class="nav-cta">まず相談する</a></li>
+  </ul>
+  <button class="nav-hamburger" id="navHamburger" aria-label="メニュー"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-mobile-menu" id="navMobileMenu">
+  <a href="index.html">Home</a><a href="service.html">Service</a><a href="flow.html">Flow</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html" class="nav-cta">まず相談する</a>
+</div>
+
+<!-- ABOUT HERO -->
+<section class="about-fullhero">
+  <div class="about-fullhero-bg"></div>
+  <div class="about-fullhero-grid"></div>
+  <div class="about-hero-grid" style="display:grid; grid-template-columns:1fr 1fr; gap:6rem; align-items:center; max-width:1100px; margin:0 auto; width:100%; position:relative; z-index:2;">
+    <div>
+      <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>About</span></div>
+      <div class="page-hero-label" style="position:static; animation: fadeUp 0.8s ease 0.2s both;">About</div>
+      <h1 style="font-family:var(--font-serif); font-size:clamp(44px,6vw,80px); font-weight:300; line-height:1.15; letter-spacing:-.02em; opacity:0; animation: fadeUp 0.9s ease 0.4s forwards;">建築と<em style="font-style:italic; color:var(--c-accent);">環境</em>で、<br>未来を変える<br>専門家。</h1>
+      <p style="font-size:15px; color:var(--c-muted); line-height:1.9; font-weight:300; margin-top:2rem; max-width:460px; opacity:0; animation: fadeUp 0.9s ease 0.6s forwards;">ZeroEmiWorksは、建築エネルギー設計の専門知識で、すべての建物を未来価値に変えることを目指す会社です。</p>
+    </div>
+    <div style="position:relative; opacity:0; animation: fadeUp 0.9s ease 0.5s forwards;">
+      <div class="portrait-frame">
+        <!-- 画像: images/founder.jpg -->
+        <img src="images/founder.jpg" alt="代表" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="portrait-placeholder" style="display:none; align-items:center; justify-content:center; width:100%; height:100%; font-size:100px;">🏛</div>
+        <div class="portrait-overlay">
+          <div class="portrait-name">代表名（例）</div>
+          <div class="portrait-title">建築エネルギーコンサルタント / ZeroEmiWorks 代表</div>
+        </div>
+      </div>
+      <div class="portrait-badge">Founder</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER STORY -->
+<section class="section" style="background: var(--c-surface); border-top: 1px solid rgba(93,216,138,0.08);">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Founder's Story</div>
+    <h2 class="reveal" style="font-family:var(--font-serif); font-size:clamp(32px,4vw,48px); font-weight:300; line-height:1.3; margin-bottom:3rem;">なぜ、この会社を<br><em style="font-style:italic; color:var(--c-accent);">作ったのか。</em></h2>
+    <div class="story-body">
+      <p class="reveal">建築の現場で、何年も働いてきた。設計士、施工会社、デベロッパー——さまざまな現場で、環境性能の話は常に「後回し」だった。</p>
+      <p class="story-highlight reveal">「省エネ計算？設計が固まってからでいい」<br>「ZEB？コストがかかるから次の案件で」<br>「補助金？締切が間に合わなかった」</p>
+      <p class="reveal">そのたびに思った。<strong>知識があれば、変えられた。タイミングが早ければ、変えられた。</strong>専門家が最初からいれば、変えられた、と。</p>
+      <p class="reveal">ZeroEmiWorksを作ったのは、そのギャップを埋めるためだ。制度を代行するだけでなく、建物の設計思想から一緒に考えるパートナーとして。補助金を戦略に変え、環境性能を資産価値に変える専門家として。</p>
+      <p class="reveal"><strong>建物は、変われる。環境は、義務ではなく可能性だ。</strong>その信念で、ZeroEmiWorksは動いている。</p>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="section" style="background: var(--c-bg);">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Credentials</div>
+    <h2 class="reveal" style="font-family:var(--font-serif); font-size:clamp(32px,4vw,48px); font-weight:300; line-height:1.2; margin-bottom:4rem;">専門領域と<br>資格・バックグラウンド</h2>
+    <div class="cred-grid">
+      <div class="cred-card reveal">
+        <div class="cred-icon">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="2" y="8" width="16" height="10" rx="1" stroke="#5dd88a" stroke-width="1.2"/><path d="M6 8V5a4 4 0 0 1 8 0v3" stroke="#5dd88a" stroke-width="1.2"/><circle cx="10" cy="13" r="2" stroke="#5dd88a" stroke-width="1.2"/></svg>
+        </div>
+        <h3>建築物エネルギー消費性能判定員</h3>
+        <p>建築物省エネ法に基づく省エネ性能の判定を行う国家資格。一次エネルギー消費量計算・外皮性能計算を専門的に実施できる資格。</p>
+      </div>
+      <div class="cred-card reveal reveal-delay-1">
+        <div class="cred-icon">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2l2.4 5H18l-4 3.3 1.5 5.7L10 13l-5.5 3 1.5-5.7L2 7h5.6z" stroke="#5dd88a" stroke-width="1.2" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>BELS評価員</h3>
+        <p>建築物省エネルギー性能表示制度（BELS）の評価を行う資格。省エネ性能の第三者評価と認定書の発行に必要な専門資格。</p>
+      </div>
+      <div class="cred-card reveal">
+        <div class="cred-icon">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="7" stroke="#5dd88a" stroke-width="1.2"/><path d="M10 6v4l3 2" stroke="#5dd88a" stroke-width="1.2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>建築・環境分野の実務経験</h3>
+        <p>設計事務所・建設会社との協業を通じた省エネ設計・申請サポートの実務経験。建築現場の視点を持つ専門家として、現実的な提案が可能。</p>
+      </div>
+      <div class="cred-card reveal reveal-delay-1">
+        <div class="cred-icon">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 16V8l6-4 6 4v8" stroke="#5dd88a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="11" width="6" height="5" rx="0.5" stroke="#5dd88a" stroke-width="1.2"/></svg>
+        </div>
+        <h3>補助金申請・採択の支援実績</h3>
+        <p>建築省エネ分野の補助金申請を複数支援。採択率の高い書類作成ノウハウと、審査機関との折衝経験を保有。</p>
+      </div>
+    </div>
+    <div class="expertise-list reveal">
+      <div class="expertise-item"><span>省エネ計算</span></div>
+      <div class="expertise-item"><span>BELS評価</span></div>
+      <div class="expertise-item"><span>ZEB設計</span></div>
+      <div class="expertise-item"><span>CASBEE評価</span></div>
+      <div class="expertise-item"><span>補助金申請</span></div>
+      <div class="expertise-item"><span>設計初期相談</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="section" style="background: var(--c-surface); border-top: 1px solid rgba(93,216,138,0.08);">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Philosophy</div>
+    <h2 class="reveal" style="font-family:var(--font-serif); font-size:clamp(32px,4vw,48px); font-weight:300; line-height:1.2; margin-bottom:4rem;">仕事への姿勢</h2>
+    <div class="philosophy-quotes">
+      <div class="philosophy-quote reveal">
+        <div class="quote-num">01</div>
+        <blockquote>「制度の代行ではなく、価値の設計者であること」</blockquote>
+        <p>申請書を作るだけが仕事ではない。クライアントの建物が、なぜその性能を目指すべきかを共に考え、最適な設計を提案する。</p>
+      </div>
+      <div class="philosophy-quote reveal reveal-delay-1">
+        <div class="quote-num">02</div>
+        <blockquote>「複雑な制度を、シンプルな言葉で」</blockquote>
+        <p>省エネ法・BELS・ZEB——専門家でなければ理解しにくい制度を、クライアントが判断できる言葉に翻訳することが、真の専門性だと思っている。</p>
+      </div>
+      <div class="philosophy-quote reveal reveal-delay-2">
+        <div class="quote-num">03</div>
+        <blockquote>「設計の最初から関わることが、最大の付加価値」</blockquote>
+        <p>竣工後の後追いでは、性能は上げられない。初期段階から関与することで、コスト効率の高い環境性能を実現する。これが私たちの存在意義。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANY INFO -->
+<section class="section" style="background: var(--c-bg);">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Company Info</div>
+    <h2 class="reveal" style="font-family:var(--font-serif); font-size:clamp(28px,3vw,40px); font-weight:300; line-height:1.2; margin-bottom:3rem;">会社概要</h2>
+    <table class="company-table reveal">
+      <tr><th>会社名</th><td>ZeroEmiWorks（ゼロエミワークス）</td></tr>
+      <tr><th>設立</th><td>2025年（準備中）</td></tr>
+      <tr><th>代表者</th><td>代表者名（準備中）</td></tr>
+      <tr><th>事業内容</th><td>建築物省エネルギー計算・BELS評価支援・ZEB設計支援・CASBEE評価支援・省エネ補助金申請支援・建築環境設計コンサルティング</td></tr>
+      <tr><th>対応エリア</th><td>全国（オンライン対応）</td></tr>
+      <tr><th>営業時間</th><td>平日 9:00〜18:00（メールは24時間受付）</td></tr>
+      <tr><th>メール</th><td>info@zeroemworks.jp（準備中）</td></tr>
+      <tr><th>保有資格</th><td>建築物エネルギー消費性能判定員 / BELS評価員</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- PAGE CTA -->
+<section class="page-cta on-surface">
+  <div class="page-cta-bg">ABOUT</div>
+  <div class="page-cta-inner">
+    <div class="section-eyebrow" style="justify-content:center;">Work With Us</div>
+    <h2>一度、<em>話しましょう。</em></h2>
+    <p>どんなプロジェクトでも、まず話すことから始まります。設計の段階でも、補助金の相談でも、気軽にご連絡ください。</p>
+    <a href="contact.html" class="btn-primary">無料相談を申し込む →</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><div class="logo-mark">ZE</div><span class="logo-text">ZeroEmiWorks</span></a>
+        <p>建築エネルギー設計を通して、環境問題の解決に貢献する。省エネ計算・BELS・ZEB・補助金支援の専門会社。</p>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="service.html">Service</a></li><li><a href="flow.html">Flow</a></li><li><a href="faq.html">FAQ</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="service.html">省エネ計算</a></li><li><a href="service.html">BELS評価</a></li><li><a href="service.html">ZEB設計</a></li><li><a href="service.html">CASBEE</a></li><li><a href="service.html">補助金支援</a></li></ul></div>
+        <div class="footer-col"><h4>Info</h4><ul><li><a href="#">プライバシーポリシー</a></li><li><a href="#">特定商取引法</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 ZeroEmiWorks. All rights reserved.</span>
+      <span class="footer-accent">Building for a <span>Zero Emission</span> Future.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
